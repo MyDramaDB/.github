@@ -1,6 +1,12 @@
 # MyDramaDB
 
-Jung Ji-so plays the teenage Moon Dong-eun in *The Glory*. If she looks familiar, she was also Da-hye, the student getting English lessons in *Parasite*. [Cast of The Glory](https://mydramadb.com/shows/the-glory/credits) · [Netflix cast guide](https://www.netflix.com/tudum/articles/the-glory-season-1-cast-guide)
+## What can I watch this week?
+
+Check [dramas airing now](https://mydramadb.com/on-air) to find a series in progress. If you already follow one, the [weekly schedule](https://mydramadb.com/schedule) shows when to look for the next episode.
+
+## Where have I seen that actor?
+
+Jung Ji-so plays the teenage Moon Dong-eun in *The Glory*. If she looks familiar, she was also Da-hye, the student getting English lessons in *Parasite*. Search the [people directory](https://mydramadb.com/people) to follow an actor across roles. [Cast of The Glory](https://mydramadb.com/shows/the-glory/credits) · [Netflix cast guide](https://www.netflix.com/tudum/articles/the-glory-season-1-cast-guide)
 
 ## Episode summaries and broadcaster posts
 
