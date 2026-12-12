@@ -12,9 +12,11 @@ Jung Ji-so plays the teenage Moon Dong-eun in *The Glory*. If she looks familiar
 
 Coming back to *The Remarried Empress* after a break? The [episode 1 recap](https://mydramadb.com/shows/the-remarried-empress#episode-s1-e1) covers the hunt and the messenger bird in three sentences. Select **Summary** on the episode row to read it. If you want the making-of video, [Disney Plus Korea's posts about the show](https://mydramadb.com/shows/the-remarried-empress/social) include its announcement and a link to the original post.
 
-## Read an episode summary in Korean
+## Practice reading Korean
 
 Who is looking for the sword in *Alchemy of Souls*? The Korean sentence leaves out the subject. Try the [one-page worksheet (PDF)](https://raw.githubusercontent.com/MyDramaDB/.github/main/profile/resources/alchemy-of-souls-korean-reading.pdf) before you check the English version. The worksheet includes three questions and an answer key. [Read the Korean episode summary](https://mydramadb.com/ko/shows/alchemy-of-souls#episode-s1-e2) by expanding episode 2.
+
+How can one drama lead in more states while another leads nationwide? [Read a K-drama search map in Korean](https://github.com/MyDramaDB/.github/tree/main/profile/resources) and check your answers against the English article. The five questions also come as a printable worksheet.
 
 ## Look up Korean dramas with MCP
 
