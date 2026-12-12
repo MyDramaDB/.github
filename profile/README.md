@@ -8,6 +8,8 @@ Check [dramas airing now](https://mydramadb.com/on-air) to find a series in prog
 
 Jung Ji-so plays the teenage Moon Dong-eun in *The Glory*. If she looks familiar, she was also Da-hye, the student getting English lessons in *Parasite*. Search the [people directory](https://mydramadb.com/people) to follow an actor across roles. [Cast of The Glory](https://mydramadb.com/shows/the-glory#cast) · [Netflix cast guide](https://www.netflix.com/tudum/articles/the-glory-season-1-cast-guide)
 
+Reading the end credits in Chinese? [Match two characters from *The Story Untold* to their actors](https://mydramadb.github.io/mydramadb-mcp/#credits-example). Open each answer to check the names in Chinese and English.
+
 ## Episode summaries and broadcaster posts
 
 Coming back to *The Remarried Empress* after a break? The [episode 1 recap](https://mydramadb.com/shows/the-remarried-empress#episode-s1-e1) covers the hunt and the messenger bird in three sentences. Select **Summary** on the episode row to read it. If you want the making-of video, [Disney Plus Korea's posts about the show](https://mydramadb.com/shows/the-remarried-empress/social) include its announcement and a link to the original post.
